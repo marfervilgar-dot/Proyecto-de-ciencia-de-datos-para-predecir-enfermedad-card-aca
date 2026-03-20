@@ -1,1 +1,0 @@
-# Proyecto-de-ciencia-de-datos-para-predecir-enfermedad-card-aca
